@@ -1,5 +1,8 @@
 <p>개발자 김무관입니다</p>
-
+<br>
+<p>전공: sever</p> 
+<br>
+<p>부전공: SE(System Engineer)</p>
 <br>
 
 <div align="center">
