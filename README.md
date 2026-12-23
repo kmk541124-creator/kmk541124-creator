@@ -10,7 +10,7 @@
 
   <h3> Languages </h3>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,c,py&theme=light" alt="Languages" />
+    <img src="https://skillicons.dev/icons?i=java,c,py,go,lua&theme=light" alt="Languages" />
   </a>
   <br>
   <img src="https://img.shields.io/badge/x86%20Assembly-6E4C13?style=for-the-badge&logoColor=white" alt="x86 Assembly" />
